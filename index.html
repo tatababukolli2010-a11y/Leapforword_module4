@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="te">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Practice Sentences – Module 4 · చదువుదాం – ఆడుదాం</title>
+<style>
+:root{--bg:#f1fbff;--ink:#23323b;--blue:#0a8fb8;--blue2:#06688a;--yellow:#ffd54a;--pink:#ff6f91;--green:#2bb673;--red:#e9475b;--card:#fff;--muted:#6b7b85;--sh:0 6px 18px rgba(20,60,80,.13)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:"Noto Sans Telugu","Nirmala UI","Gautami",system-ui,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+button{font-family:inherit;cursor:pointer;border:none}
+header{background:linear-gradient(135deg,#0a8fb8,#06688a 65%,#054f69);color:#fff;padding:14px 14px 18px;border-radius:0 0 26px 26px;box-shadow:var(--sh);position:relative;overflow:hidden}
+header:after{content:"";position:absolute;right:-40px;top:-40px;width:140px;height:140px;border-radius:50%;background:rgba(255,213,74,.35)}
+.hrow{display:flex;align-items:center;gap:12px;position:relative;z-index:1}
+.photo{width:84px;height:84px;border-radius:50%;border:4px solid var(--yellow);background:#fff center/cover no-repeat;flex:none;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+.htxt h1{margin:0;font-size:20px;line-height:1.25}
+.htxt p{margin:3px 0 0;font-size:13px;opacity:.95}
+.back{position:relative;z-index:1;background:rgba(255,255,255,.22);color:#fff;padding:7px 14px;border-radius:20px;font-size:14px;margin-bottom:10px;font-weight:700}
+main{max-width:900px;margin:0 auto;padding:14px}
+.screen{display:none;animation:fade .3s}.screen.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.bigbtns{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:6px 0 16px}
+.big{border-radius:22px;padding:20px 10px;color:#fff;font-size:19px;font-weight:800;box-shadow:var(--sh);display:flex;flex-direction:column;align-items:center;gap:6px}
+.big span{font-size:46px}
+.big.read{background:linear-gradient(135deg,#ff8a5b,#ff6f91)}
+.big.play{background:linear-gradient(135deg,#7b61ff,#0a8fb8)}
+h2{font-size:18px;margin:16px 0 10px}
+.tip{background:#fff3cd;border-radius:12px;padding:9px 12px;font-size:13px;margin:8px 0 12px;line-height:1.6}
+.wgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.wcard{background:var(--card);border-radius:20px;padding:14px 8px;box-shadow:var(--sh);text-align:center;border-bottom:5px solid var(--yellow)}
+.wcard .e{font-size:54px;line-height:1.1}
+.wcard .w{font-size:22px;font-weight:900;color:var(--blue2);font-family:system-ui,sans-serif}
+.wcard .t{font-size:15px;font-weight:700;color:var(--pink)}
+.wcard i{font-style:normal;font-size:12px;color:var(--muted)}
+.whead{background:var(--card);border-radius:22px;box-shadow:var(--sh);padding:14px;text-align:center;margin-bottom:12px}
+.whead .e{font-size:84px;line-height:1.1;animation:pop .45s}
+@keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.12)}100%{transform:scale(1)}}
+.whead .w{font-size:38px;font-weight:900;color:var(--blue2);font-family:system-ui,sans-serif}
+.whead .t{font-size:22px;font-weight:800;color:var(--pink)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:10px}
+.ab{background:var(--blue);color:#fff;border-radius:14px;padding:11px 14px;font-size:15px;font-weight:700;box-shadow:0 3px 0 var(--blue2)}
+.ab.y{background:var(--yellow);color:var(--ink);box-shadow:0 3px 0 #d9a900}
+.ab.p{background:var(--pink);box-shadow:0 3px 0 #c9476b}
+.ab:active{transform:translateY(3px);box-shadow:none}
+.sent{background:var(--card);border-radius:18px;box-shadow:var(--sh);padding:14px;margin-bottom:12px;border-left:7px solid var(--blue);transition:.3s}
+.sent.act{border-left-color:var(--yellow);background:#fffbea;transform:scale(1.01)}
+.sent .no{display:inline-flex;width:28px;height:28px;border-radius:50%;background:var(--yellow);font-weight:900;align-items:center;justify-content:center;margin-right:6px;font-family:system-ui}
+.sent .en{font-size:19px;line-height:1.55;font-family:system-ui,sans-serif;font-weight:600}
+.sent .tel{font-size:16.5px;line-height:1.7;color:#4a3a6a;margin-top:6px}
+.cw{color:var(--pink);font-weight:900}
+.kw{background:#d9f3ff;border-radius:6px;padding:0 3px;font-weight:800}
+.w{border-radius:6px;cursor:pointer}
+.w.k{background:#ffe066 !important;color:#c2185b;box-shadow:0 0 0 3px #ffe066}
+.w.rd{text-decoration:underline 2px #9fe0e0;text-underline-offset:4px}
+.sb{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.sb button{background:#e6f6fc;color:var(--blue2);border-radius:12px;padding:8px 12px;font-weight:800;font-size:14px}
+.nav{display:flex;justify-content:space-between;margin-top:8px;gap:10px}
+.nav .ab{flex:1}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.chip{flex:none;background:#fff;border:2px solid #cfe8f2;border-radius:20px;padding:7px 13px;font-size:14px;font-weight:700;color:var(--ink)}
+.chip.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.ggrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.gb{background:var(--card);border-radius:18px;padding:14px 8px;box-shadow:var(--sh);text-align:center;border-top:6px solid var(--c,#0a8fb8)}
+.gb span{font-size:38px;display:block}.gb b{display:block;font-size:15px;margin-top:4px}.gb i{font-style:normal;font-size:11.5px;color:var(--muted)}
+.gtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-weight:800}
+.prog{height:12px;background:#d7eaf2;border-radius:10px;overflow:hidden;margin-bottom:14px}
+.prog div{height:100%;background:linear-gradient(90deg,var(--yellow),var(--green));transition:.4s;width:0}
+.stage{background:var(--card);border-radius:24px;box-shadow:var(--sh);padding:18px 14px;text-align:center;min-height:300px}
+.q{font-size:16.5px;font-weight:700;margin-bottom:10px;color:var(--muted)}
+.qe{font-size:70px;line-height:1.1;margin:4px 0;animation:pop .4s}
+.qs{font-size:21px;line-height:1.6;font-weight:700;font-family:system-ui,sans-serif;margin:8px 0}
+.qt{font-size:18px;line-height:1.7;font-weight:700;color:#4a3a6a;margin:8px 0}
+.blank{display:inline-block;min-width:90px;border-bottom:3px solid var(--blue);color:var(--green)}
+.opts{display:grid;grid-template-columns:1fr;gap:10px;margin-top:14px}
+.opts.two{grid-template-columns:1fr 1fr}
+.op{background:#f4fbff;border:3px solid #cde8ef;border-radius:16px;padding:12px 10px;font-size:18px;font-weight:700;color:var(--ink);font-family:system-ui,"Noto Sans Telugu",sans-serif;line-height:1.45;text-align:left}
+.opts.two .op{text-align:center;font-size:20px}
+.op.te{font-family:inherit;font-size:16.5px}
+.op.ok{background:#d8f8e6;border-color:var(--green);animation:pop .4s}
+.op.no{background:#ffe0e4;border-color:var(--red);animation:shake .4s}
+@keyframes shake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.built{min-height:60px;border:3px dashed #9fd3e6;border-radius:16px;padding:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;align-items:center;margin:10px 0}
+.tiles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.tile{background:var(--yellow);border-radius:12px;padding:9px 12px;font-size:19px;font-weight:800;box-shadow:0 4px 0 #d9a900;font-family:system-ui,sans-serif;color:var(--ink)}
+.tile.put{background:#d8f8e6;box-shadow:none;border:2px solid var(--green)}
+.tile.used{visibility:hidden}.tile.no{background:#ffb3bd;animation:shake .4s}
+.mlist{display:flex;flex-direction:column;gap:8px;text-align:left}
+.mi{background:#f4fbff;border:3px solid #cde8ef;border-radius:14px;padding:10px;font-size:16px;font-weight:700;color:var(--ink);line-height:1.5;text-align:left;font-family:system-ui,"Noto Sans Telugu",sans-serif}
+.mi.te{font-family:inherit;color:#4a3a6a}
+.mi.sel{border-color:var(--yellow);background:#fff6d1}
+.mi.done{background:#d8f8e6;border-color:var(--green);opacity:.7}
+.mi.no{border-color:var(--red);animation:shake .4s}
+.mi b{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--blue);color:#fff;align-items:center;justify-content:center;font-size:13px;margin-right:6px}
+.mi.te b{background:var(--pink)}
+.lab{font-weight:900;margin:14px 0 6px;text-align:left}
+.fb{min-height:30px;font-size:18px;font-weight:800;margin-top:12px;line-height:1.5}
+.fb.ok{color:var(--green)}.fb.no{color:var(--red)}
+.tf{display:flex;gap:14px;justify-content:center;margin-top:16px}
+.end{text-align:center;padding:20px}.end .stars{font-size:52px;letter-spacing:4px}.end h3{font-size:26px;margin:8px 0}
+.confetti{position:fixed;top:-20px;font-size:26px;animation:fall 2.6s linear forwards;pointer-events:none;z-index:99}
+@keyframes fall{to{transform:translateY(110vh) rotate(540deg)}}
+footer{text-align:center;padding:18px 12px 26px;font-size:14px;color:var(--blue2);font-weight:700}
+@media(min-width:640px){.wgrid{grid-template-columns:repeat(4,1fr)}.ggrid{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <button class="back" id="backBtn" style="display:none" onclick="goBack()">⬅ వెనుకకు</button>
+  <div class="hrow">
+    <div class="photo" style="background-image:url(data:image/jpeg;base64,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)"></div>
+    <div class="htxt">
+      <h1>Practice Sentences – Module 4</h1>
+      <p>📖 చదువుదాం · 🔊 విందాం · 🎮 ఆడుదాం — English Literacy Program</p>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="screen on" id="s-home">
+    <div class="bigbtns">
+      <button class="big read" onclick="show('words')"><span>📖</span>రీడింగ్ యాప్</button>
+      <button class="big play" onclick="openGames()"><span>🎮</span>ఆటలు – కృత్యాలు</button>
+    </div>
+    <div class="tip">💡 ప్రతి పదానికి 6 ఆంగ్ల వాక్యాలు, వాటి తెలుగు అర్థాలు ఉన్నాయి. 🔊 నొక్కి వాక్యం విను, తర్వాత బిగ్గరగా చదువు. ఆటలలో: వాక్యం–అర్థం జతపరచడం, ఖాళీలు నింపడం, ప్రశ్నలకు జవాబులు ఉన్నాయి.</div>
+    <h2>📚 భావన పదాలు (Concept Words)</h2>
+    <div class="wgrid" id="homeWords"></div>
+  </section>
+
+  <section class="screen" id="s-words">
+    <h2>📖 ఒక పదాన్ని ఎంచుకోండి</h2>
+    <div class="wgrid" id="readWords"></div>
+  </section>
+
+  <section class="screen" id="s-read">
+    <div class="whead">
+      <div class="e" id="rE"></div><div class="w" id="rW"></div><div class="t" id="rT"></div>
+      <div class="acts">
+        <button class="ab" onclick="speak([[WORDS[rw].w,'en-IN',.7],[WORDS[rw].te,'te-IN',.9]])">🔊 పదం</button>
+        <button class="ab y" id="autoBtn" onclick="toggleAuto()">▶️ అన్నీ వినిపించు</button>
+      </div>
+    </div>
+    <div id="sentList"></div>
+    <div class="nav"><button class="ab y" onclick="openRead(rw-1)">⬅ ముందు పదం</button><button class="ab y" onclick="openRead(rw+1)">తరువాతి పదం ➡</button></div>
+  </section>
+
+  <section class="screen" id="s-games">
+    <h2>1️⃣ పదం ఎంచుకోండి</h2>
+    <div class="chips" id="gameChips"></div>
+    <h2>2️⃣ ఆట ఎంచుకోండి</h2>
+    <div class="ggrid" id="gameGrid"></div>
+  </section>
+
+  <section class="screen" id="s-play">
+    <div class="gtop"><span id="gName"></span><span>⭐ <span id="gScore">0</span></span></div>
+    <div class="prog"><div id="gProg"></div></div>
+    <div class="stage" id="stage"></div>
+  </section>
+</main>
+<footer>ఈ యాప్ ఉపాధ్యాయుడు <b>కొల్లి తాతబాబు</b> చే డిజైన్ చేయబడినది</footer>
+<script>
+const WORDS=[
+{w:"Onion",te:"ఉల్లిపాయ",e:"🧅",s:[
+["An onion is a round layered vegetable used in most Indian cooking.","ఉల్లిపాయ గుండ్రంగా ఉండే, పొరలు కలిగిన కూరగాయ. దీనిని భారతదేశంలో ఎక్కువ వంటల్లో ఉపయోగిస్తారు.","onion","ఉల్లిపాయ"],
+["Onions bring taste and flavour to most Indian dishes and curries.","ఉల్లిపాయలు భారతీయ వంటకాలకు, కూరలకు మంచి రుచి మరియు సువాసనను ఇస్తాయి.","taste and flavour","రుచి మరియు సువాసనను"],
+["I am peeling onions to help my mother cook dinner today.","ఈరోజు రాత్రి భోజనం వండేందుకు అమ్మకు సహాయం చేయడానికి నేను ఉల్లిపాయల తొక్క తీస్తున్నాను.","peeling onions","ఉల్లిపాయల తొక్క తీస్తున్నాను"],
+["The cook chopped onions and fried them in the pan.","వంటవాడు ఉల్లిపాయలను తరిగి పాన్‌లో వేయించాడు.","fried them in the pan","పాన్‌లో వేయించాడు"],
+["Do farmers depend on good rain to grow a good onion crop?","మంచి ఉల్లిపాయ పంట పండించడానికి రైతులు మంచి వర్షాలపై ఆధారపడతారా?","good rain","మంచి వర్షాలపై"],
+["Onion prices will fall when farmers bring a large harvest to the market.","రైతులు ఎక్కువ ఉల్లిపాయ పంటను మార్కెట్‌కు తీసుకువస్తే, ఉల్లిపాయల ధరలు తగ్గుతాయి.","market","మార్కెట్‌కు"]],
+q:[["What am I doing to help my mother cook dinner?","Peeling onions"],["What did the cook do after chopping onions?","Fried them in the pan"]]},
+{w:"Vessel",te:"పాత్ర",e:"🍲",s:[
+["A vessel is a container used to cook, store, or carry food.","పాత్ర అనేది ఆహారాన్ని వండడానికి, నిల్వ చేయడానికి లేదా తీసుకెళ్ళడానికి ఉపయోగించే వస్తువు.","vessel","పాత్ర"],
+["Vessels of different sizes are used in every Indian kitchen for cooking.","భారతదేశంలోని ప్రతి వంటగదిలో వంట కోసం వివిధ పరిమాణాల పాత్రలను ఉపయోగిస్తారు.","every Indian kitchen","భారతదేశంలోని ప్రతి వంటగదిలో"],
+["My grandmother is cleaning the brass vessels in the kitchen after lunch.","మా అమ్మమ్మ మధ్యాహ్న భోజనం తర్వాత వంటగదిలోని ఇత్తడి పాత్రలను శుభ్రం చేస్తోంది.","My grandmother","మా అమ్మమ్మ"],
+["A potter made clay vessels by hand and sold them at the village fair.","ఒక కుమ్మరి చేతితో మట్టి పాత్రలను తయారు చేసి గ్రామ జాతరలో అమ్మాడు.","village fair","గ్రామ జాతరలో"],
+["Do most Indian homes use steel or brass vessels for everyday cooking?","భారతదేశంలోని చాలా ఇళ్ళలో రోజువారీ వంటకు ఉక్కు (స్టీల్) పాత్రలను లేదా ఇత్తడి పాత్రలను ఉపయోగిస్తారా?","steel","ఉక్కు (స్టీల్)"],
+["Steel vessels will last many years if cleaned and stored with care.","ఉక్కు పాత్రలను శుభ్రంగా ఉంచి జాగ్రత్తగా భద్రపరిస్తే, అవి చాలా సంవత్సరాలు మన్నుతాయి.","many years","చాలా సంవత్సరాలు"]],
+q:[["Where did the potter sell the clay vessels?","At the village fair"],["How long will steel vessels last?","Many years"]]},
+{w:"Lotus",te:"తామర పువ్వు",e:"🪷",s:[
+["Lotus is India's national flower and it grows in muddy ponds.","తామర భారతదేశ జాతీయ పుష్పం. ఇది బురదతో ఉన్న చెరువుల్లో పెరుగుతుంది.","national flower","జాతీయ పుష్పం"],
+["A lotus grows in muddy water yet it is very beautiful.","తామర బురద నీటిలో పెరిగినా చాలా అందంగా ఉంటుంది.","very beautiful","చాలా అందంగా"],
+["She is drawing a lotus flower for her school art project.","ఆమె తన పాఠశాల కళా ప్రాజెక్ట్ కోసం తామర పువ్వు చిత్రాన్ని గీస్తోంది.","school art project","పాఠశాల కళా ప్రాజెక్ట్"],
+["Children drew lotus flowers during the art class at school last week.","గత వారం పాఠశాలలో జరిగిన కళా తరగతిలో పిల్లలు తామర పువ్వుల చిత్రాలు గీశారు.","art class","కళా తరగతిలో"],
+["Does the lotus bloom every morning and close its petals at night?","తామర పువ్వు ప్రతి ఉదయం వికసించి, రాత్రి తన రేకులను మూసుకుంటుందా?","every morning","ప్రతి ఉదయం"],
+["The government will protect lotus ponds near villages to preserve local nature.","స్థానిక ప్రకృతిని సంరక్షించడానికి ప్రభుత్వం గ్రామాల దగ్గర ఉన్న తామర చెరువులను కాపాడుతుంది.","lotus ponds","తామర చెరువులను"]],
+q:[["Where did children draw lotus flowers last week?","In the art class at school"],["What will the government protect near villages?","Lotus ponds"]]},
+{w:"Writer",te:"రచయిత",e:"✍️",s:[
+["A writer is a person who writes stories, books, or poems.","రచయిత అంటే కథలు, పుస్తకాలు లేదా కవితలు రాసే వ్యక్తి.","stories, books, or poems","కథలు, పుస్తకాలు లేదా కవితలు"],
+["Writers use their imagination to express ideas and entertain their readers.","రచయిత తన ఊహాశక్తిని ఉపయోగించి తన ఆలోచనలను వ్యక్తపరుస్తాడు. అలాగే తన రచనలతో పాఠకులను ఆనందపరుస్తాడు.","imagination","ఊహాశక్తిని"],
+["The famous writer works quietly in a library or at home.","ప్రసిద్ధ రచయిత గ్రంథాలయంలో లేదా ఇంట్లో ప్రశాంతంగా కూర్చుని రచనలు రాస్తాడు.","library","గ్రంథాలయంలో"],
+["I am reading a story written by a famous Indian writer.","నేను ఒక ప్రసిద్ధ భారతీయ రచయిత రాసిన కథను చదువుతున్నాను.","famous Indian writer","ప్రసిద్ధ భారతీయ రచయిత"],
+["The writer writes stories and the publisher prints them into books.","రచయిత కథలను రాస్తాడు. ప్రచురణకర్త వాటిని పుస్తకాల రూపంలో ముద్రిస్తాడు.","publisher","ప్రచురణకర్త"],
+["Our school writer will publish a story in the magazine next term.","మా పాఠశాల రచయిత వచ్చే విద్యా కాలంలో పాఠశాల పత్రికలో ఒక కథను ప్రచురిస్తారు.","magazine","పత్రికలో"]],
+q:[["What does a writer write?","Stories, books or poems"],["Who prints the stories into books?","The publisher"]]},
+{w:"Cupboard",te:"అలమార / బీరువా",e:"🗄️",s:[
+["A cupboard is a wooden box used to store clothes and things.","అలమార అనేది బట్టలు మరియు ఇతర వస్తువులను భద్రపరచడానికి ఉపయోగించే చెక్కతో చేసిన బీరువా.","wooden box","చెక్కతో చేసిన బీరువా"],
+["Families keep clothes, books, and documents inside their cupboards.","కుటుంబ సభ్యులు తమ బట్టలు, పుస్తకాలు మరియు ముఖ్యమైన పత్రాలను అలమారలో ఉంచుతారు.","documents","ముఖ్యమైన పత్రాలను"],
+["There is a large cupboard in the corner of our bedroom.","మా పడకగదిలో ఒక మూల పెద్ద అలమార ఉంది.","corner","మూల"],
+["I am keeping my toys and books inside the cupboard.","నేను నా బొమ్మలు, పుస్తకాలను అలమారలో ఉంచుతున్నాను.","toys and books","బొమ్మలు, పుస్తకాలను"],
+["Mother arranges clothes in the cupboard and children keep their books there.","అమ్మ అలమారలో బట్టలను సర్దుతుంది. పిల్లలు తమ పుస్తకాలను అందులో ఉంచుతారు.","arranges clothes","బట్టలను సర్దుతుంది"],
+["Father will buy a new cupboard for the bedroom next month.","వచ్చే నెల నాన్న మా పడకగది కోసం కొత్త అలమారను కొనుగోలు చేస్తారు.","next month","వచ్చే నెల"]],
+q:[["Where is the large cupboard?","In the corner of our bedroom"],["What will father buy next month?","A new cupboard"]]},
+{w:"Coconut",te:"కొబ్బరికాయ",e:"🥥",s:[
+["A coconut is a large round fruit with a hard brown shell.","కొబ్బరికాయ అనేది గట్టి గోధుమరంగు పెంకు కలిగిన పెద్ద గుండ్రని కాయ.","hard brown shell","గట్టి గోధుమరంగు పెంకు"],
+["Coconut water is very helpful to the body on hot days.","వేసవి రోజుల్లో కొబ్బరి నీరు తాగడం శరీరానికి చాలా మేలు చేస్తుంది.","hot days","వేసవి రోజుల్లో"],
+["Tall coconut trees grow along the road near our village.","మా గ్రామం దగ్గర రహదారి పక్కన ఎత్తైన కొబ్బరి చెట్లు ఉన్నాయి.","Tall coconut trees","ఎత్తైన కొబ్బరి చెట్లు"],
+["I am drinking sweet coconut water at the market.","నేను మార్కెట్‌లో తియ్యటి కొబ్బరి నీరు తాగుతున్నాను.","sweet coconut water","తియ్యటి కొబ్బరి నీరు"],
+["The farmer climbs the tree and the worker collects the coconuts below.","రైతు చెట్టు ఎక్కి కొబ్బరికాయలు కోస్తాడు. కూలీలు వాటిని కింద సేకరిస్తారు.","worker","కూలీలు"],
+["Mother will use fresh coconut to make sweet halwa for the festival.","పండుగ కోసం అమ్మ తియ్యని హల్వా తయారు చేయడానికి తాజా కొబ్బరిని ఉపయోగిస్తుంది.","sweet halwa","తియ్యని హల్వా"]],
+q:[["What kind of shell does a coconut have?","A hard brown shell"],["What will mother make with fresh coconut?","Sweet halwa"]]}
+];
+
+const SENTS=[];WORDS.forEach((w,wi)=>w.s.forEach((s,si)=>SENTS.push({wi,si,en:s[0],te:s[1],ek:s[2],tk:s[3],e:w.e,w:w.w})));
+const esc=t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+function hlEn(o,blank){let t=o.en;
+  if(blank)t=t.replace(o.ek,"\u0001");
+  else t=t.replace(o.ek,"\u0002"+o.ek+"\u0003");
+  t=t.replace(new RegExp("\\b("+WORDS[o.wi].w+"(e?s)?)\\b","gi"),'<span class="cw">$1</span>');
+  return t.replace("\u0001",'<span class="blank">&nbsp;</span>').replace("\u0002",'<span class="kw">').replace("\u0003","</span>")}
+function wEn(o){const ks=o.en.indexOf(o.ek),ke=ks+o.ek.length;const cre=new RegExp("^"+WORDS[o.wi].w+"(e?s)?$","i");
+  return o.en.replace(/[A-Za-z][A-Za-z']*/g,(m,off)=>`<span class="w${off>=ks&&off<ke?" kw":""}${cre.test(m)?" cw":""}" onclick="speak([[this.textContent,'en-IN',.7]])">${m}</span>`)}
+function hlTe(o,blank){return blank?o.te.replace(o.tk,'<span class="blank">&nbsp;</span>'):o.te.replace(o.tk,'<span class="kw">'+o.tk+'</span>')}
+
+// speech
+let voices=[];function loadV(){voices=speechSynthesis.getVoices()}
+if("speechSynthesis" in window){loadV();speechSynthesis.onvoiceschanged=loadV}
+function pickVoice(l){l=l.toLowerCase();return voices.find(v=>v.lang.toLowerCase().replace("_","-")===l)||voices.find(v=>v.lang.toLowerCase().startsWith(l.slice(0,2)))}
+let tokS=0;
+function speak(parts,cb){const tok=++tokS;if(!("speechSynthesis" in window)){setTimeout(()=>cb&&cb(),900);return}
+  speechSynthesis.cancel();let i=0;
+  const next=()=>{if(tok!==tokS)return;if(i>=parts.length){cb&&cb();return}
+    const [t,lang,rate,on,kel]=parts[i++];const u=new SpeechSynthesisUtterance(t);u.lang=lang||"en-IN";const v=pickVoice(u.lang);if(v)u.voice=v;u.rate=rate||.85;const K=kel?karaoke(kel,t,u,tok):null;
+    let done=false;const fin=()=>{if(done)return;done=true;clearTimeout(g);if(K)K.end();setTimeout(next,200)};
+    const g=setTimeout(fin,3000+t.length*110);u.onend=fin;u.onerror=fin;speechSynthesis.speak(u)};
+  setTimeout(next,60)}
+function karaoke(el,text,u,tok){const sp=[...el.querySelectorAll(".w")];sp.forEach(s=>s.classList.remove("k","rd"));
+  const offs=[];text.replace(/[A-Za-z][A-Za-z']*/g,(m,o)=>{offs.push([o,m.length])});
+  let bMode=false,timers=[],cur=-1;
+  const mark=i=>{if(tokS!==tok||i===cur||i>=sp.length)return;for(let j=0;j<sp.length;j++){sp[j].classList.toggle("k",j===i);sp[j].classList.toggle("rd",j<i)}cur=i};
+  u.onstart=()=>{const ms=72/(u.rate||.85);let tm=0;offs.forEach((o,i)=>{timers.push(setTimeout(()=>{if(!bMode)mark(i)},tm));const gap=text.slice(o[0]+o[1],(offs[i+1]||[text.length])[0]);tm+=(o[1]+1)*ms+(/[.,!?;:"]/.test(gap)?260:40)})};
+  u.onboundary=e=>{if(e.name&&e.name!=="word")return;bMode=true;let i=0;for(let j=0;j<offs.length;j++)if(offs[j][0]<=e.charIndex+1)i=j;mark(i)};
+  return{end(){timers.forEach(clearTimeout);sp.forEach(s=>{s.classList.remove("k");s.classList.remove("rd")})}}}
+function stopSpeak(){document.querySelectorAll('.w.k,.w.rd').forEach(s=>s.classList.remove('k','rd'));tokS++;try{speechSynthesis.cancel()}catch(e){}}
+
+// nav
+let stack=["home"];
+function show(id,push=true){stopSpeak();stopAuto();document.querySelectorAll(".screen").forEach(s=>s.classList.remove("on"));
+  document.getElementById("s-"+id).classList.add("on");if(push&&stack[stack.length-1]!==id)stack.push(id);
+  document.getElementById("backBtn").style.display=stack.length>1?"inline-block":"none";window.scrollTo({top:0,behavior:"smooth"})}
+function goBack(){if(stack.length>1){stack.pop();show(stack[stack.length-1],false)}}
+history.pushState(null,"");addEventListener("popstate",()=>{if(stack.length>1){goBack();history.pushState(null,"")}});
+
+// reading
+const wc=(w,i)=>`<button class="wcard" onclick="openRead(${i})"><div class="e">${w.e}</div><div class="w">${w.w}</div><div class="t">${w.te}</div><i>6 వాక్యాలు</i></button>`;
+document.getElementById("homeWords").innerHTML=WORDS.map(wc).join("");
+document.getElementById("readWords").innerHTML=WORDS.map(wc).join("");
+let rw=0,auto=false;
+function openRead(i){rw=(i+WORDS.length)%WORDS.length;const W=WORDS[rw];show("read");
+  const e=document.getElementById("rE");e.textContent=W.e;e.style.animation="none";void e.offsetWidth;e.style.animation="";
+  document.getElementById("rW").textContent=W.w;document.getElementById("rT").textContent=W.te;
+  document.getElementById("sentList").innerHTML=SENTS.filter(o=>o.wi===rw).map(o=>`<div class="sent" id="sn${o.si}"><div class="en"><span class="no">${o.si+1}</span><span class="ek">${wEn(o)}</span></div><div class="tel">${hlTe(o)}</div>
+   <div class="sb"><button onclick="readS(${o.si},'en')">🔊 English</button><button onclick="readS(${o.si},'te')">🔊 తెలుగు</button><button onclick="readS(${o.si},'both')">🔁 రెండూ</button></div></div>`).join("");
+  speak([[W.w,"en-IN",.7],[W.te,"te-IN",.9]])}
+function mark(si){document.querySelectorAll(".sent").forEach(x=>x.classList.remove("act"));const el=document.getElementById("sn"+si);if(el){el.classList.add("act");el.scrollIntoView({behavior:"smooth",block:"center"})}}
+function readS(si,m,cb){const o=WORDS[rw].s[si];mark(si);const p=[];if(m!=="te")p.push([o[0],"en-IN",.8,null,document.querySelector('#sn'+si+' .ek')]);if(m!=="en")p.push([o[1],"te-IN",.95]);speak(p,cb)}
+function toggleAuto(){if(auto){stopAuto();stopSpeak();return}auto=true;document.getElementById("autoBtn").textContent="⏸️ ఆపు";let k=0;
+  const go=()=>{if(!auto)return;if(k>=6){stopAuto();return}readS(k++,"both",()=>setTimeout(go,600))};go()}
+function stopAuto(){auto=false;const b=document.getElementById("autoBtn");if(b)b.textContent="▶️ అన్నీ వినిపించు"}
+
+// games
+const GAMES=[
+ {id:"mt",n:"వాక్యం – అర్థం జతపరచు",i:"🔗",d:"ఆంగ్ల వాక్యాన్ని తెలుగు అర్థంతో కలుపు",c:"#ff6f91"},
+ {id:"fe",n:"ఖాళీ నింపు (English)",i:"✍️",d:"వాక్యంలో సరైన పదం నింపు",c:"#7b61ff"},
+ {id:"ft",n:"అర్థం ఖాళీలో రాయి",i:"📝",d:"బోల్డ్ పదం అర్థంతో తెలుగు ఖాళీ నింపు",c:"#0a8fb8"},
+ {id:"me",n:"తెలుగు అర్థం గుర్తించు",i:"🇮🇳",d:"ఆంగ్ల వాక్యానికి సరైన అర్థం",c:"#ffb300"},
+ {id:"ls",n:"విని వాక్యం గుర్తించు",i:"👂",d:"వాక్యం విని సరైనది నొక్కు",c:"#2bb673"},
+ {id:"jb",n:"వాక్యం అమర్చు",i:"🧩",d:"పదాలను వరుసలో పెట్టు",c:"#e9475b"},
+ {id:"qa",n:"ప్రశ్న – జవాబు",i:"❓",d:"ప్రశ్నకు 2–3 పదాల జవాబు",c:"#00a3e0"},
+ {id:"pw",n:"చిత్రం – పదం",i:"🖼️",d:"వాక్యం చూసి భావన పదం గుర్తించు",c:"#8d6e63"},
+];
+let gW=-1,G=null;
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function openGames(){show("games");renderGames()}
+function setGW(i){gW=i;renderGames()}
+function renderGames(){document.getElementById("gameChips").innerHTML=`<button class="chip ${gW===-1?"on":""}" onclick="setGW(-1)">అన్నీ</button>`+WORDS.map((w,i)=>`<button class="chip ${gW===i?"on":""}" onclick="setGW(${i})">${w.e} ${w.w}</button>`).join("");
+  document.getElementById("gameGrid").innerHTML=GAMES.map(g=>`<button class="gb" style="--c:${g.c}" onclick="startGame('${g.id}')"><span>${g.i}</span><b>${g.n}</b><i>${g.d}</i></button>`).join("")}
+const poolS=()=>gW===-1?SENTS:SENTS.filter(o=>o.wi===gW);
+const QAS=[];WORDS.forEach((w,wi)=>w.q.forEach(q=>QAS.push({wi,q:q[0],a:q[1],e:w.e})));
+function startGame(id){const g=GAMES.find(x=>x.id===id);let qs,rounds;
+  if(id==="mt"){qs=shuf(gW===-1?WORDS.map((_,i)=>i):[gW]);rounds=gW===-1?3:1}
+  else if(id==="qa"){qs=shuf(gW===-1?QAS:QAS.filter(o=>o.wi===gW));rounds=qs.length<4?qs.length*2:8}
+  else if(id==="jb"){qs=shuf(poolS().filter(o=>o.en.split(" ").length<=12));rounds=Math.min(8,qs.length)}
+  else{qs=shuf(poolS());rounds=Math.min(10,qs.length)}
+  G={g,id,qs,qi:0,r:0,rounds,score:0,max:id==="mt"?rounds*6:rounds,lock:false};show("play");
+  document.getElementById("gName").textContent=g.i+" "+g.n;nextRound()}
+function nextQ(){return G.qs[G.qi++%G.qs.length]}
+function upd(){document.getElementById("gScore").textContent=G.score;document.getElementById("gProg").style.width=(G.r/G.rounds*100)+"%"}
+function nextRound(){upd();G.lock=false;if(G.r>=G.rounds)return endGame();({mt:rMT,fe:rFE,ft:rFT,me:rME,ls:rLS,jb:rJB,qa:rQA,pw:rPW})[G.id]()}
+const PR=["Very good!","Excellent!","Super!","Well done!","Great job!"];
+function right(parts,msg){G.score++;upd();const fb=document.getElementById("fb");if(fb){fb.className="fb ok";fb.innerHTML="🎉 సరైనది! "+(msg||"")}
+  confetti(6);speak([[PR[Math.floor(Math.random()*5)],"en-IN",.95],...parts],()=>{G.r++;nextRound()})}
+function wrong(){const fb=document.getElementById("fb");if(fb){fb.className="fb no";fb.textContent="😟 మళ్ళీ ప్రయత్నించు!"}speak([["Try again","en-IN",.95]],()=>{G.lock=false})}
+function mcq(html,opts,isRight,cls,label,onOk,say){const st=document.getElementById("stage");
+  st.innerHTML=html+`<div class="opts ${cls||""}">${opts.map((o,i)=>`<button class="op ${o.te?"te":""}" data-i="${i}">${label(o)}</button>`).join("")}</div><div class="fb" id="fb"></div>`;
+  st.querySelectorAll(".op").forEach(b=>b.onclick=()=>{if(G.lock)return;G.lock=true;const o=opts[+b.dataset.i];
+    if(isRight(o)){b.classList.add("ok");onOk()}else{b.classList.add("no");wrong()}});if(say)speak(say)}
+function pickOthers(arr,n,bad){const out=[];const seen=new Set(bad);for(const x of shuf(arr)){if(out.length>=n)break;if(seen.has(x))continue;seen.add(x);out.push(x)}return out}
+// 1 match columns
+function rMT(){const wi=nextQ();const W=WORDS[wi];const L=W.s.map((s,i)=>({i,t:s[0]}));const R=shuf(W.s.map((s,i)=>({i,t:s[1]})));let sel=null,found=0;
+  const st=document.getElementById("stage");
+  st.innerHTML=`<div class="qe">${W.e}</div><div class="q">ఆంగ్ల వాక్యం నొక్కి, దాని తెలుగు అర్థం నొక్కు — <b>${W.w}</b></div>
+  <div class="lab">English</div><div class="mlist">${L.map((o,k)=>`<button class="mi" data-l="${k}"><b>${k+1}</b>${o.t}</button>`).join("")}</div>
+  <div class="lab">తెలుగు</div><div class="mlist">${R.map((o,k)=>`<button class="mi te" data-r="${k}"><b>${"abcdef"[k]}</b>${o.t}</button>`).join("")}</div><div class="fb" id="fb"></div>`;
+  st.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{if(G.lock||b.classList.contains("done"))return;st.querySelectorAll("[data-l]").forEach(x=>x.classList.remove("sel"));b.classList.add("sel");sel=L[+b.dataset.l];speak([[sel.t,"en-IN",.85]])});
+  st.querySelectorAll("[data-r]").forEach(b=>b.onclick=()=>{if(G.lock||b.classList.contains("done"))return;if(!sel){const fb=document.getElementById("fb");fb.className="fb no";fb.textContent="ముందు ఒక English వాక్యం నొక్కండి 👆";return}
+    const o=R[+b.dataset.r];const lb=st.querySelector("[data-l].sel");
+    if(o.i===sel.i){G.lock=true;lb.classList.remove("sel");lb.classList.add("done");b.classList.add("done");found++;G.score++;upd();const fb=document.getElementById("fb");fb.className="fb ok";fb.textContent="🎉 సరైన జత! ("+found+"/6)";sel=null;
+      speak([[o.t,"te-IN",.95]],()=>{G.lock=false;if(found===6){confetti(14);speak([["Excellent! All matched!","en-IN",.95]],()=>{G.r++;nextRound()})}else st.querySelector("[data-l]:not(.done)").scrollIntoView({behavior:"smooth",block:"center"})})}
+    else{b.classList.add("no");setTimeout(()=>b.classList.remove("no"),400);speak([["Try again","en-IN",.95]])}})}
+// 2 fill English
+function rFE(){const o=nextQ();const keys=[...new Set(SENTS.map(x=>x.ek))];const opts=shuf([o.ek,...pickOthers(keys,3,[o.ek])]);
+  mcq(`<div class="qe">${o.e}</div><div class="q">ఖాళీలో సరైన పదం / పదబంధం ఎంచుకో</div><div class="qs" id="qsx">${hlEn(o,true)}</div><div class="qt">${o.te}</div>`,
+    opts.map(t=>({t})),x=>x.t===o.ek,"",x=>x.t,()=>{document.getElementById("qsx").innerHTML=hlEn(o);right([[o.en,"en-IN",.85]])})}
+// 3 PDF-style Telugu blank
+function rFT(){const o=nextQ();const keys=[...new Set(SENTS.map(x=>x.tk))];const opts=shuf([o.tk,...pickOthers(keys,3,[o.tk])]);
+  mcq(`<div class="q">బోల్డ్ చేసిన పదానికి అర్థాన్ని తెలుగు వాక్యంలోని ఖాళీలో నింపు</div><div class="qs">${hlEn(o)}</div><div class="qt" id="qtx">${hlTe(o,true)}</div>`,
+    opts.map(t=>({t,te:1})),x=>x.t===o.tk,"",x=>x.t,()=>{document.getElementById("qtx").innerHTML=hlTe(o);right([[o.ek,"en-IN",.8],[o.tk,"te-IN",.95]])},[[o.en,"en-IN",.85]])}
+// 4 meaning
+function rME(){const o=nextQ();const opts=shuf([o,...pickOthers(SENTS,2,[o]).filter(x=>x!==o)]);
+  mcq(`<div class="qe">${o.e}</div><div class="q">ఈ వాక్యానికి సరైన తెలుగు అర్థం ఏది?</div><div class="qs">${hlEn(o)}</div>`,
+    opts.map(x=>({t:x.te,te:1,o:x})),x=>x.o===o,"",x=>x.t,()=>right([[o.te,"te-IN",.95]]),[[o.en,"en-IN",.85]])}
+// 5 listen
+function rLS(){const o=nextQ();const same=SENTS.filter(x=>x.wi===o.wi&&x!==o);const opts=shuf([o,...pickOthers(same,2,[])]);
+  mcq(`<div class="qe">👂</div><div class="q">వాక్యం విని, సరైన వాక్యాన్ని నొక్కు</div><button class="ab y" id="rep">🔊 మళ్ళీ విను</button>`,
+    opts.map(x=>({t:x.en,o:x})),x=>x.o===o,"",x=>x.t,()=>right([[o.te,"te-IN",.95]]),[[o.en,"en-IN",.8]]);
+  document.getElementById("rep").onclick=()=>speak([[o.en,"en-IN",.75]])}
+// 6 jumble
+function rJB(){const o=nextQ();const words=o.en.split(" ");let pos=0;const tiles=shuf(words.map((t,i)=>({t,i})));const st=document.getElementById("stage");
+  st.innerHTML=`<div class="qe">${o.e}</div><div class="q">పదాలను సరైన వరుసలో నొక్కి వాక్యం తయారు చెయ్యి</div><div class="qt">${o.te}</div>
+  <div class="built" id="built"></div><div class="tiles">${tiles.map((x,k)=>`<button class="tile" data-k="${k}">${x.t}</button>`).join("")}</div>
+  <div class="acts"><button class="ab y" id="hint">🔊 వాక్యం విను</button></div><div class="fb" id="fb"></div>`;
+  document.getElementById("hint").onclick=()=>speak([[o.en,"en-IN",.75]]);
+  st.querySelectorAll(".tile").forEach(b=>b.onclick=()=>{if(G.lock)return;const x=tiles[+b.dataset.k];
+    if(x.t===words[pos]){pos++;b.classList.add("used");const s=document.createElement("span");s.className="tile put";s.textContent=x.t;document.getElementById("built").appendChild(s);
+      if(pos===words.length){G.lock=true;right([[o.en,"en-IN",.85]])}}
+    else{b.classList.add("no");setTimeout(()=>b.classList.remove("no"),400)}})}
+// 7 Q&A
+function rQA(){const o=nextQ();const ans=[...new Set(QAS.map(x=>x.a))];const opts=shuf([o.a,...pickOthers(ans,3,[o.a])]);
+  mcq(`<div class="qe">${o.e}</div><div class="q">ప్రశ్నకు సరైన జవాబు (2–3 పదాలు) ఎంచుకో</div><div class="qs">${o.q}</div>`,
+    opts.map(t=>({t})),x=>x.t===o.a,"",x=>x.t,()=>right([[o.a,"en-IN",.85]]),[[o.q,"en-IN",.85]])}
+// 8 picture-word
+function rPW(){const o=nextQ();const W=WORDS[o.wi];const opts=shuf([W,...pickOthers(WORDS,3,[W])]);
+  const masked=o.en.replace(new RegExp("\\b"+W.w+"(e?s)?\\b","gi"),'<span class="blank">&nbsp;</span>');
+  mcq(`<div class="qe">${W.e}</div><div class="q">చిత్రం, వాక్యం చూసి ఖాళీలో సరైన పదం ఎంచుకో</div><div class="qs">${masked}</div>`,
+    opts.map(x=>({t:x.e+" "+x.w,x})),x=>x.x===W,"two",x=>x.t,()=>right([[W.w,"en-IN",.75],[o.en,"en-IN",.85]]))}
+function endGame(){const pct=G.score/G.max;const stars=pct>=.9?3:pct>=.6?2:1;document.getElementById("gProg").style.width="100%";confetti(30);
+  document.getElementById("stage").innerHTML=`<div class="end"><div class="stars">${"⭐".repeat(stars)}${"☆".repeat(3-stars)}</div><h3>${stars===3?"అద్భుతం! 🏆":stars===2?"చాలా బాగుంది! 👏":"బాగుంది! మళ్ళీ ఆడు 💪"}</h3>
+  <p style="font-size:20px;font-weight:800">స్కోర్: ${G.score} / ${G.max}</p><div class="acts"><button class="ab y" onclick="startGame('${G.id}')">🔁 మళ్ళీ ఆడు</button><button class="ab" onclick="goBack()">🎮 ఇతర ఆటలు</button></div></div>`;
+  speak([[stars===3?"Excellent! You are a star!":"Good job! Play again!","en-IN",.95]])}
+function confetti(n){const em=["🎉","⭐","🎈","✨","🌟","🍬"];for(let i=0;i<n;i++){const d=document.createElement("div");d.className="confetti";d.textContent=em[i%em.length];
+  d.style.left=Math.random()*100+"vw";d.style.animationDelay=Math.random()*.6+"s";document.body.appendChild(d);setTimeout(()=>d.remove(),3400)}}
+</script>
+</body>
+</html>
